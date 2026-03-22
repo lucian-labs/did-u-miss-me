@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "did-u-miss-me"
+version = "0.1.0"
+description = "Rolling audio/video capture daemon — retroactively save what you missed"
+requires-python = ">=3.10"
+dependencies = [
+    "pystray>=0.19",
+    "Pillow>=10.0",
+]
+
+[project.scripts]
+did-u-miss-me = "did_u_miss_me.main:main"
+
+[tool.setuptools.packages.find]
+include = ["did_u_miss_me*"]
